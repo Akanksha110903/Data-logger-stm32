@@ -1,0 +1,57 @@
+# Build folders
+Debug/
+Release/
+build/
+Build/
+
+# Object files
+*.o
+*.obj
+*.elf
+*.map
+*.hex
+*.bin
+*.d
+*.su
+
+# IDE files
+.settings/
+.project
+.cproject
+*.launch
+
+# VS Code
+.vscode/
+
+# CubeIDE / Eclipse metadata
+.metadata/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+
+# CMake (if used)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Python cache (if any scripts)
+__pycache__/
+*.pyc
+
+# Linker output
+*.lst
+
+# Keil / IAR leftovers (just in case)
+*.uvguix.*
+*.uvoptx
+*.uvprojx
+*.eww
+*.ewp
+*.ewd
